@@ -21,6 +21,7 @@
 		
 		<!-- Others-->
 		<Reference Include="Serilog" />
+		<Reference Include="RailroaderModSettings" />
 
 		<!-- Nuget -->
 		<PackageReference Include="Krafs.Publicizer" Version="2.2.1">

@@ -18,10 +18,13 @@ All features are off by default and can be enabled from the mod's settings menu 
 
 ## How to install
 
-1. Download this mods zip and extract it into Documents/Railroader/Mods
-2. In RailRoader, enable Preferences → Features → Experimental → Allow Unsafe DLL Mods
-3. Restart the game
-4. Main menu → Mods → checkbox on this mod
+1. Install [Railroader Mod Settings](https://www.nexusmods.com/railroader/mods/1982?tab=description)
+2. Download this mods zip and extract it into Railroader's Mods folder.  
+   a. On Windows: `C:\Users\<USER>\Documents\Railroader\Mods`  
+   b. On Linux: `/home/.steam/steam/steamapps/compdata/1683150/pfx/drive_c/users/steamuser/Documents/Railroader/Mods`
+3. In RailRoader, enable Preferences → Features → Experimental → Allow Unsafe DLL Mods
+4. Restart the game
+5. Main menu → Mods → tick the checkbox on this mod
 
 ## Support me?
 
