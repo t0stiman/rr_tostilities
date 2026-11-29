@@ -2,6 +2,7 @@
 using System.Reflection;
 using HarmonyLib;
 using Railroader.Modding;
+using RailroaderModSettings;
 
 namespace tostilities;
 
@@ -15,12 +16,17 @@ public sealed class ModEntryPoint : IModEntryPoint
 	{
 		Context = context_;
 		
-		MySettings = new Settings();
-		
 		try
 		{
 			harmony = new Harmony(context_.ModIdentifier);
 			harmony.PatchAll(Assembly.GetExecutingAssembly());
+			
+			MySettings = SettingsRegistry.Register<Settings>(
+				Context.ModIdentifier,
+				"Tostilities",
+				onChanged: settings => settings.OnChanged() 
+			)
+			.GetValues<Settings>();
 		}
 		catch (Exception ex)
 		{
