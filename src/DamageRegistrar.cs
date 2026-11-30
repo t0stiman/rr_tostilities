@@ -9,13 +9,12 @@ public class DamageRegistrar
 {
 	private DamageRegistrar(){}
 
-	private static DamageRegistrar? instance;
 	public static DamageRegistrar Instance
 	{
 		get
 		{
-			instance ??= new DamageRegistrar();
-			return instance;
+			field ??= new DamageRegistrar();
+			return field;
 		}
 	}
 	
