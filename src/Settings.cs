@@ -54,7 +54,7 @@ public sealed class Settings
 	// public bool MergePaymentMessages = false;
 	
 	// Logging
-	private const string logging = "Logging stuff";
+	private const string logging = "Logging";
 	
 	[ModSetting("Log messages to the in-game console as well as Player.log", Section = logging)]
 	public bool LogToConsole = false;

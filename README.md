@@ -4,7 +4,7 @@ A Railroader utilities mod.
 
 ## Features
 
-All tweaks are off by default and can be enabled from the mod's settings menu.
+All tweaks are off by default and can be enabled from the mod's settings menu (ctrl + F10).
 
 - Disable derailing
 - Disable damage to rolling stock
